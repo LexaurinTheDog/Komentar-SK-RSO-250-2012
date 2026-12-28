@@ -502,6 +502,16 @@ Odsek 12 zavádza princíp viacročnej platnosti cenového rozhodnutia vydaného
 
 Odseky 15 až 17 upravujú vzťah medzi vnútorným korporátnym rozhodovaním regulovaného subjektu (schválenie návrhu ceny najvyšším orgánom obchodnej spoločnosti či družstva alebo spoločníkmi osobných spoločností) a jeho predložením úradu – tento mechanizmus zabezpečuje, že návrh ceny, ktorý má významný dosah na odberateľov, je podložený riadnym vnútorným rozhodnutím najvyššej úrovne riadenia regulovaného subjektu, a nie iba rozhodnutím výkonného manažmentu; ak takéto predchádzajúce schválenie chýba pri doplnení návrhu s vplyvom na cenu, úrad na takéto doplnenie neprihliada (odsek 16), respektíve postačuje aj následné preukázanie splnenia podmienok na prenesenie tejto právomoci na štatutárny orgán (odsek 17). Odsek 18 napokon rieši použiteľnosť vykonávacieho cenového predpisu vydaného podľa § 40 ods. 1 aj na cenové konanie o tarife alebo rozdelení nákladov podľa § 12 ods. 1 písm. g), čím sa zjednocuje metodický rámec naprieč rôznymi spôsobmi vykonávania cenovej regulácie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžf/33/2016](https://obcan.justice.sk/content/public/item/3a5d924d-ac11-42ee-8a05-962d79cd1d0c) — 24. 8. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžf-33-2016.md)
+  > „Najvyšší súd v danej veci dospel k záveru, že zákonodarca špeciálne v zákone č. 250/2012 Z.z. upravil status účastníctva v konaní o cenovej regulácii, ako aj podmienky na vydanie cenového rozhodnutia, ktorého doručenia sa žalobcovia domáhali. … Z tohto dôvodu nie je možné rozšíriť zákonnú úpravu účastníctva v konaní o cenovej regulácii podľa § 14 zákona č. 250/2012 Z.z. nad rámec zákona o cenovej regulácii, keďže v tomto prípade ide o prípad stanovenia okruhu účastníkov správneho konania priamo zo zákona.“
+  >
+  > „Zákon o správnom konaní je všeobecnou normou verejného práva, ktorá v § 14 upravuje status účastníka správneho konania. Tento všeobecný predpis verejného práva o účastníctve v konaní, je možno aplikovať iba v prípade, ak v osobitných právnych predpisoch nie je status účastníctva pre určitý druh správneho konania špeciálne zákonodarcom upravený. Pri opačnom výklade by sa negoval účinok špeciálneho právneho predpisu, ktorým je zákon č. 250/2012 Z.z.“
+  *Poznámka:* Neskoršími novelami bol okruh účastníkov podľa § 14 ods. 3 rozšírený o ministerstvo v niektorých cenových konaniach; záver o prednosti osobitnej úpravy pred správnym poriadkom tým nie je dotknutý.
+- *NS SR* [4Sžf/47/2015](https://obcan.justice.sk/content/public/item/3e119fff-c213-4728-959a-0cd453924c1f) — 5. 4. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžf-47-2015.md)
+  > „Najvyšší súd dospel k záveru, že napriek vyslovenému právnemu názoru o aplikácii § 14 ods. 3 zákona č. 250/2012 Z. z. prednostne pred aplikáciou § 14 ods. 1, 2 správneho poriadku, žalobcovia neosvedčili status účastníctva v správnom konaní ani podľa § 14 ods. 1 správneho poriadku, keď nepreukázali konkrétny zásah do svojich práv nadobudnutých rozhodnutím.“
+
 ### § 15
 
 Konanie o vecnej regulácii

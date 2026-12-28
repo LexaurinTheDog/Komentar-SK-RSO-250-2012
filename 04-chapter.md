@@ -508,6 +508,19 @@ Odsek 5 zakotvuje najprísnejší sankčný mechanizmus zákona - ak sa deliktu 
 
 Odsek 7 stanovuje kritériá pre individualizáciu výšky pokuty v rámci zákonom stanoveného rozpätia - úrad prihliada najmä na spôsob, čas trvania a následky protiprávneho stavu, ako aj na recidívu, teda na opakované spáchanie deliktu do troch rokov od právoplatnosti predchádzajúceho rozhodnutia o pokute, čo umožňuje sprísniť postih pri opakovanom porušovaní. Odsek 8 stanovuje subjektívnu jednoročnú a objektívnu päťročnú prekluzívnu lehotu na začatie konania o uložení pokuty, počítanú od zistenia, respektíve od spáchania deliktu, čím sa zabezpečuje právna istota regulovaných subjektov pred neobmedzeným časovým rizikom sankčného postihu. Odsek 9 určuje vecnú príslušnosť na prvostupňové rozhodovanie príslušnému organizačnému útvaru úradu, čo je vnútroorganizačné pravidlo zabezpečujúce špecializáciu rozhodovacej činnosti. Odsek 10 napokon určuje, že výnos z pokút plynie do štátneho rozpočtu, nie do rozpočtu samotného úradu, čím sa vylučuje akýkoľvek finančný záujem úradu na ukladaní pokút a posilňuje sa jeho nestrannosť pri sankčnom rozhodovaní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Stk/9/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-9-2025.md)
+  > „Podľa § 36 ods. 8 zákona č. 250/2012 Z. z. konanie o uložení pokuty možno začať do jedného roka odo dňa, keď úrad zistil, že došlo k správnemu deliktu. Kasačný súd sa nestotožnil s názorom sťažovateľa, že týmto okamihom je moment, kedy dostal správny orgán podnet o spáchaní správneho deliktu. V tom okamihu sa správny orgán ešte kvalifikovane nedozvedel o spáchaní správneho deliktu. Dostal len podnet o možnosti spáchania správneho deliktu. Až po ukončení kontroly, ktorú na základe takéhoto podnetu vykonal, mohol vysloviť, že správny delikt bol spáchaný.“
+  >
+  > „Až na základe výsledkov vykonanej kontroly môže správny orgán ustáliť stav porušenia alebo neporušenia povinnosti zo strany konkrétneho subjektu a prijať primerané opatrenia a uložiť pokutu.“
+  *Poznámka:* Výklad sa týka začiatku plynutia subjektívnej jednoročnej lehoty podľa § 36 ods. 8; aktuálne znenie zároveň ustanovuje objektívnu päťročnú lehotu.
+- *NSS SR* [1Asan/15/2021](https://obcan.justice.sk/content/public/item/eeacc43c-5953-4e43-8d71-89f397fd174b) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-15-2021.md)
+  > „Zo znenia hypotézy predmetného ustanovenia je možné abstrahovať, že správneho deliktu sa dopustí ten, kto nedodrží cenovú reguláciu podľa všeobecne záväzného právneho predpisu vydaného úradom, (ktorým je v predmetom prípade vyhláška č. 221/2013 Z.z.). Neuzatvorenie novej zmluvy o pripojení do regionálnej distribučnej sústavy v súvislosti s pripojením zariadenia výrobcu elektriny do miestnej distribučnej sústavy nie je nedodržaním cenovej regulácie, v dôsledku čoho podľa názoru kasačného súdu správe orgány nesprávne subsumovali konanie sťažovateľa pod skutkovú podstatu § 36 ods. 1 písm. p/ zákona č. 250/ 2012 Z.z.“
+  >
+  > „Opačný prístup by mal za následok nerešpektovanie trestnoprávnej zásady nullum crimen sine lege (žiaden trestný čin bez zákona).“
+  *Poznámka:* Rozhodnutie sa týka § 36 ods. 1 písm. p) v znení, ktoré ešte nezahŕňalo nedodržanie vecnej regulácie podľa všeobecne záväzného právneho predpisu úradu.
+
 ### § 37
 
 **Doslovné znenie:**
