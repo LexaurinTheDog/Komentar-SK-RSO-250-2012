@@ -224,6 +224,10 @@ Paragraf 11 taxatívne vymedzuje vecný rozsah cenovej regulácie vo všetkých 
 
 Odseky 3 a 4 rozširujú cenovú reguláciu aj mimo elektroenergetiky a plynárenstva, konkrétne na tepelnú energetiku (výroba, distribúcia a dodávka tepla okrem chladu) a na vodné hospodárstvo (výroba, distribúcia a dodávka pitnej vody verejným vodovodom, odvádzanie a čistenie odpadovej vody verejnou kanalizáciou a niektoré ďalšie s tým súvisiace činnosti). Zámerné vylúčenie chladu z regulácie tepla svedčí o tom, že zákonodarca považuje chladenie za činnosť dostatočne konkurenčnú na to, aby nevyžadovala cenový dohľad. Odsek 5 v spojení s odsekom 6 upravuje osobitný, podmienený režim regulácie dodávky elektriny a plynu zraniteľným odberateľom v rámci združenej dodávky – ide o ochranný mechanizmus, ktorý sa uplatní, iba pokiaľ úrad všeobecne záväzným predpisom nerozhodne o jeho obmedzení alebo úplnom nevykonávaní, čo môže urobiť len vtedy, ak pominuli dôvody regulácie a trh sám osebe postačuje na zachovanie účelu regulácie podľa § 3 ods. 1; rozsah takéhoto obmedzenia možno naviazať na veľkosť dodávateľa meranú počtom odberných miest, aby nedošlo k oslabeniu ochrany zraniteľných odberateľov u malých dodávateľov s obmedzenou vyjednávacou silou. Odsek 7 napokon rieši vzťah cenových rozhodnutí úradu k prípadom, keď cenu určuje osobitný predpis (typicky ide o krízovú alebo inú mimoriadnu reguláciu ceny nariadením vlády) – v takom prípade sa cenové rozhodnutie úradu neuplatní a ustupuje osobitnej úprave, čím sa predchádza kolízii dvoch súbežne platných cien za tú istú regulovanú činnosť.
 
+**Overenie ceny v spore o nedoplatok.** Okresný súd v bodoch 6 a 7 posudzoval dohodu o cene v rámci cenovej regulácie. Porovnal predložené cenové rozhodnutia úradu a cenníky, ktoré dodávateľ podľa nich uplatňoval pri dodávke elektriny do domácnosti. Porušenie regulovaných podmienok v tejto veci nezistil.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
 ### § 12
 
 Spôsob vykonávania cenovej regulácie
